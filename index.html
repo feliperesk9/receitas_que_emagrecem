@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
     <title>Receitas que Emagrecem — Você vai deixar pra janeiro de novo?</title>
-    <meta name="description" content="Você vai deixar pra janeiro de novo? Dê o primeiro passo ainda esse ano, com a semana já decidida. Receitas de segunda a domingo, Planner, checklist e lista de compras." />
+    <meta name="description" content="Você vai deixar pra janeiro de novo? Dê o primeiro passo ainda esse ano, com a semana já decidida. Receitas de segunda a domingo, Planner, lista de compras e preparo de domingo." />
     <!-- Meta Pixel -->
     <script>
       !function(f,b,e,v,n,t,s)
@@ -411,7 +411,36 @@
         display:grid; place-items:center;
       }
       .upsell .u-ico svg{ width:28px; height:28px; }
-      .upsell h3{ margin:0 0 5px; font-size:1.25rem; }
+      .plan-guarantee{
+        margin:10px 0 0;
+        text-align:center;
+        font-size:.82rem;
+        color:var(--ink-soft);
+      }
+      .guarantee{
+        margin-top:20px;
+        background:#fff;
+        border:2px solid var(--green);
+        border-radius:18px;
+        padding:22px 26px;
+        display:flex;
+        align-items:center;
+        gap:18px;
+        box-shadow:0 8px 24px rgba(17,53,34,.06);
+      }
+      .guarantee-ico{
+        flex:0 0 auto;
+        width:48px;
+        height:48px;
+        border-radius:14px;
+        background:rgba(31,111,67,.1);
+        color:var(--green);
+        display:grid;
+        place-items:center;
+      }
+      .guarantee-ico svg{ width:26px; height:26px; }
+      .guarantee h3{ margin:0 0 4px; font-size:1.12rem; color:var(--ink); }
+      .guarantee p{ margin:0; color:var(--ink-soft); font-size:.95rem; }
       .upsell p{ margin:0; color:var(--ink-soft); font-size:.97rem; max-width:56ch; }
       .upsell .u-tag{
         font-weight:800; color:var(--green-deep); background:var(--chip);
@@ -561,7 +590,7 @@
             <p class="vs-sub">A semana decidida, no seu ritmo, sem depender de ninguém</p>
             <ul class="vs-list">
               <li><span class="vs-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><strong>28 receitas por semana, 4 por dia</strong>, de segunda a domingo, na ordem certa</li>
-              <li><span class="vs-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><strong>Planner numa página só</strong> pra geladeira, com checklist pra marcar com X</li>
+              <li><span class="vs-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><strong>Planner numa página só</strong> pra geladeira, pra marcar com X as refeições feitas</li>
               <li><span class="vs-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><strong>Lista de compras + preparo de domingo:</strong> uma compra resolve a semana</li>
               <li><span class="vs-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><strong>Você se organiza sozinha:</strong> sem grupo, sem cobrança, no seu ritmo</li>
               <li><span class="vs-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><strong>Comida brasileira de verdade:</strong> arroz, feijão e pizza de frigideira na sexta</li>
@@ -642,7 +671,7 @@
               </li>
               <li>
                 <span class="get-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3 6 1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17"/></svg></span>
-                <div><strong>Checklist pra marcar com X</strong><span>Cada refeição feita vira um X no Planner. Você enxerga seu progresso na geladeira, dia após dia, sem aplicativo e sem complicação.</span></div>
+                <div><strong>Marcação com X direto no Planner</strong><span>Cada refeição feita vira um X no Planner. Você enxerga seu progresso na geladeira, dia após dia, sem aplicativo e sem complicação.</span></div>
               </li>
               <li>
                 <span class="get-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span>
@@ -713,7 +742,7 @@
           <div class="step">
             <span class="num">3</span>
             <strong>Receba tudo no WhatsApp e no e-mail</strong>
-            <p>Enviamos as receitas, o Planner, o checklist, a lista de compras e o preparo de domingo no seu WhatsApp e no seu e-mail — e o material também fica online, num link pra você acessar quando quiser, salvar e imprimir.</p>
+            <p>Enviamos as receitas, o Planner, a lista de compras e o preparo de domingo no seu WhatsApp e no seu e-mail — e o material também fica online, num link pra você acessar quando quiser, salvar e imprimir.</p>
           </div>
           <div class="step">
             <span class="num">4</span>
@@ -751,12 +780,13 @@
             <ul>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>A semana completa</strong>, enviada no seu WhatsApp e no seu e-mail — e online, num link pra acessar</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>28 receitas</strong> — 4 por dia, de segunda a domingo</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Planner da semana numa página só + checklist</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Planner da semana numa página só, pra marcar com X</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Lista de compras da semana</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Preparo antecipado de domingo</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Guia de trocas inteligentes</span></li>
             </ul>
             <a class="btn btn-buy" href="https://pay.cakto.com.br/3fcr2xj_1465416" data-checkout="semanal">Quero começar minha semana</a>
+            <p class="plan-guarantee">Compra protegida com garantia de 7 dias</p>
           </article>
 
           <article class="plan featured">
@@ -772,12 +802,13 @@
             <ul>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>As 4 semanas do mês</strong>, enviadas no seu WhatsApp e no seu e-mail — e online, num link pra acessar</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>112 receitas</strong> — 28 por semana, sem repetir a semana anterior</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Planner + checklist de cada uma das 4 semanas</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Planner de cada uma das 4 semanas, pra marcar com X</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Lista de compras semana a semana</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Preparo de domingo em todas as semanas</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Você já recebe tudo de uma vez e segue no seu ritmo, semana após semana</span></li>
             </ul>
             <a class="btn btn-primary" href="https://pay.cakto.com.br/unvqsuw_1465396" data-checkout="mensal">Quero meu mês mais leve</a>
+            <p class="plan-guarantee">Compra protegida com garantia de 7 dias</p>
           </article>
         </div>
 
@@ -797,6 +828,15 @@
             <p>Além do Planner da semana, você pode levar o <strong>Checklist Diário por apenas R$ 9,90</strong>: uma página por dia pra marcar refeições, água, preparo do dia seguinte e como você se sentiu. É o adicional opcional no checkout, pra quem gosta de acompanhar de pertinho, dia após dia — você marca, você controla, no seu ritmo.</p>
           </div>
           <span class="u-tag">+ R$ 9,90 no checkout</span>
+        </div>
+
+        <!-- Garantia 7 dias -->
+        <div class="guarantee">
+          <span class="guarantee-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <div>
+            <h3>Garantia de 7 dias</h3>
+            <p>Se não for pra você, peça o reembolso em até 7 dias após a compra. Sem complicação.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -822,7 +862,7 @@
           </details>
           <details>
             <summary>Tem acompanhamento ou grupo no WhatsApp?<span class="plus" aria-hidden="true">+</span></summary>
-            <p>Não — e essa é a ideia. Nada de grupo, cobrança ou pressão. Você recebe o material completo, cola o Planner na geladeira, marca seu checklist e organiza a própria rotina, no seu ritmo e nos seus horários.</p>
+            <p>Não — e essa é a ideia. Nada de grupo, cobrança ou pressão. Você recebe o material completo, cola o Planner na geladeira, marca com X as refeições feitas e organiza a própria rotina, no seu ritmo e nos seus horários.</p>
           </details>
           <details>
             <summary>As receitas são complicadas ou caras?<span class="plus" aria-hidden="true">+</span></summary>
@@ -840,6 +880,10 @@
             <summary>Isso substitui nutricionista ou médico?<span class="plus" aria-hidden="true">+</span></summary>
             <p>Não. O Receitas que Emagrecem é um material de organização alimentar com receitas saudáveis, e não substitui a orientação individual de um médico ou nutricionista. Se você tem alguma condição de saúde, converse com seu profissional antes de mudar sua alimentação.</p>
           </details>
+          <details>
+            <summary>E se eu comprar e não gostar?<span class="plus" aria-hidden="true">+</span></summary>
+            <p>Você tem 7 dias de garantia a partir da compra. Se achar que o Receitas que Emagrecem não é pra você, é só pedir o reembolso dentro desse prazo.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -848,7 +892,8 @@
     <section class="deep" style="padding:56px 0">
       <div class="wrap" style="text-align:center; max-width:760px">
         <h2 style="margin-bottom:12px">Ano novo, <em>plano novo</em> — sem esperar janeiro</h2>
-        <p style="color:#c3d4c2; margin:0 0 26px; font-size:1.05rem">Dê o primeiro passo ainda esse ano: dias decididos, comida de verdade sem passar fome, Planner na geladeira e checklist marcado. Quando o Natal e o Ano Novo chegarem, você já vai estar no caminho — não fazendo a promessa de sempre pra janeiro.</p>
+        <p style="color:#c3d4c2; margin:0 0 12px; font-size:1.05rem">Dê o primeiro passo ainda esse ano: dias decididos, comida de verdade sem passar fome, Planner na geladeira e refeições marcadas com X. Quando o Natal e o Ano Novo chegarem, você já vai estar no caminho — não fazendo a promessa de sempre pra janeiro.</p>
+        <p style="color:#d6e4d5; margin:0 0 24px; font-size:.96rem; font-weight:600">E você ainda tem 7 dias de garantia pra decidir sem risco.</p>
         <a class="btn btn-primary" href="#planos" style="min-width:260px">Quero dar o primeiro passo</a>
       </div>
     </section>
@@ -856,7 +901,7 @@
     <footer>
       <div class="wrap">
         <p class="f-brand">Receitas que Emagrecem</p>
-        <p>Material educativo de organização alimentar com receitas saudáveis, Planner e checklist. Não há promessa de quilos específicos nem resultado garantido de peso: o material organiza a sua alimentação, e o resultado depende da sua constância. Não substitui a orientação individual de médico ou nutricionista. Resultados variam de pessoa para pessoa e dependem da sua rotina, da sua constância e das suas condições de saúde.</p>
+        <p>Material educativo de organização alimentar com receitas saudáveis e Planner da semana. Não há promessa de quilos específicos nem resultado garantido de peso: o material organiza a sua alimentação, e o resultado depende da sua constância. Não substitui a orientação individual de médico ou nutricionista. Resultados variam de pessoa para pessoa e dependem da sua rotina, da sua constância e das suas condições de saúde.</p>
         <p>Entrega digital pelo WhatsApp e pelo e-mail, com acesso online por link, após a confirmação do pagamento.</p>
       </div>
     </footer>
