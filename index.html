@@ -419,28 +419,25 @@
       }
       .guarantee{
         margin-top:20px;
-        background:#fff;
+        background:var(--card, #142219);
         border:2px solid var(--green);
         border-radius:18px;
         padding:22px 26px;
         display:flex;
         align-items:center;
         gap:18px;
-        box-shadow:0 8px 24px rgba(17,53,34,.06);
+        box-shadow:0 8px 24px rgba(17,53,34,.08);
       }
       .guarantee-ico{
         flex:0 0 auto;
-        width:48px;
-        height:48px;
-        border-radius:14px;
-        background:rgba(31,111,67,.1);
-        color:var(--green);
+        width:64px;
+        height:64px;
         display:grid;
         place-items:center;
       }
-      .guarantee-ico svg{ width:26px; height:26px; }
-      .guarantee h3{ margin:0 0 4px; font-size:1.12rem; color:var(--ink); }
-      .guarantee p{ margin:0; color:var(--ink-soft); font-size:.95rem; }
+      .guarantee-ico img{ width:64px; height:64px; object-fit:contain; }
+      .guarantee h3{ margin:0 0 4px; font-size:1.15rem; color:var(--ink); font-weight:700; }
+      .guarantee p{ margin:0; color:var(--ink-soft); font-size:.96rem; line-height:1.45; }
       .upsell p{ margin:0; color:var(--ink-soft); font-size:.97rem; max-width:56ch; }
       .upsell .u-tag{
         font-weight:800; color:var(--green-deep); background:var(--chip);
@@ -832,7 +829,7 @@
 
         <!-- Garantia 7 dias -->
         <div class="guarantee">
-          <span class="guarantee-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span class="guarantee-ico"><img src="garantia-7-dias.png" alt="Selo Garantia de 7 dias" width="64" height="64" /></span>
           <div>
             <h3>Garantia de 7 dias</h3>
             <p>Se não for pra você, peça o reembolso em até 7 dias após a compra. Sem complicação.</p>
