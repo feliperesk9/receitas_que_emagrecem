@@ -505,6 +505,43 @@
         html{ scroll-behavior:auto; }
         *{ transition:none !important; }
       }
+      .mobile-sticky-bar{
+        display:none;
+      }
+      @media (max-width: 768px){
+        .mobile-sticky-bar{
+          position:fixed;
+          left:0;
+          right:0;
+          bottom:0;
+          z-index:50;
+          display:flex;
+          align-items:center;
+          justify-content:space-between;
+          gap:12px;
+          padding:12px 16px max(12px, env(safe-area-inset-bottom, 0px));
+          background:var(--card, #142219);
+          border-top:1px solid rgba(31,111,67,.35);
+          box-shadow:0 -8px 24px rgba(0,0,0,.18);
+          transition:transform .25s ease, opacity .25s ease;
+        }
+        .mobile-sticky-bar.is-hidden{
+          opacity:0;
+          pointer-events:none;
+          transform:translateY(100%);
+        }
+        .mobile-sticky-bar strong{
+          font-size:.95rem;
+          color:var(--ink);
+          line-height:1.25;
+        }
+        .mobile-sticky-bar .btn{
+          padding:10px 16px;
+          min-height:40px;
+          font-size:.9rem;
+          flex:0 0 auto;
+        }
+      }
     </style>
   </head>
   <body>
@@ -898,6 +935,12 @@
       </div>
     </section>
 
+    <!-- Barra fixa no celular -->
+    <div class="mobile-sticky-bar" id="mobileStickyBar" aria-label="Atalho para os planos">
+      <strong>Planos a partir de R$ 19,90</strong>
+      <a class="btn btn-primary" href="#planos">Ver planos</a>
+    </div>
+
     <footer>
       <div class="wrap">
         <p class="f-brand">Receitas que Emagrecem</p>
@@ -1099,6 +1142,17 @@
             }
           });
         });
+        // Barra fixa no celular: some quando os preços (#planos) aparecem na tela.
+        var stickyBar = document.getElementById("mobileStickyBar");
+        var plansSection = document.querySelector("#planos .plans") || document.getElementById("planos");
+        if (stickyBar && plansSection && "IntersectionObserver" in window) {
+          var stickyObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              stickyBar.classList.toggle("is-hidden", entry.isIntersecting);
+            });
+          }, { threshold: 0.05 });
+          stickyObserver.observe(plansSection);
+        }
       })();
     </script>
   </body>
