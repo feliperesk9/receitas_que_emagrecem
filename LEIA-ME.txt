@@ -1,0 +1,20 @@
+QUIZ RECEITAS QUE EMAGRECEM - como subir
+
+O que tem neste zip:
+- quiz/index.html : o quiz completo, arquivo único, com imagens dentro dele e o Pixel do Meta já instalado.
+
+Como subir pelo Antigravity / GitHub:
+1. No repositório da página (receitas_que_emagrecem), crie uma pasta chamada "quiz".
+2. Coloque o arquivo index.html dentro dessa pasta quiz, sem trocar o nome.
+3. Faça commit e push para a branch main.
+4. A Vercel publica sozinha. O quiz fica em:
+   https://receitasqueemagrecem.vercel.app/quiz
+5. A página atual da raiz não muda nada.
+
+Pixel do Meta já instalado no quiz:
+- PageView ao abrir o quiz
+- ViewContent quando a pessoa chega a ver os planos
+- InitiateCheckout ao clicar num plano (Semanal R$ 19,90 / Mensal R$ 47,90)
+
+Botões de compra já apontam para os links atuais da Cakto.
+Não coloque token da API de Conversões neste arquivo.
